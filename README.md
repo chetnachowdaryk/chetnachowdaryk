@@ -1,4 +1,4 @@
-# Hi, I'm Chetna! 👋
+# Hi, I'm Chetna Chowdary Kurra! 👋
 
 🎓 **Computer Science and Engineering Undergraduate | Aspiring Researcher**
 
